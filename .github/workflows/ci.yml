@@ -27,7 +27,7 @@ jobs:
           cache: true
           install: false
       # Socket Firewall (free, no token) blocks malicious packages during the install below.
-      - uses: SocketDev/action@v1.3.2
+      - uses: SocketDev/action@v1.4.0
         with:
           mode: firewall-free
       # Each check tees its output to ci-results/ and keeps going on failure,
